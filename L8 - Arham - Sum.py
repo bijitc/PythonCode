@@ -1,5 +1,5 @@
 #input an integer value 
-n = int(input("Enter the number whose sum you want to find: "))
+n = int(input("Enter a whole number: "))
 
 sum = 0
 
